@@ -11,7 +11,7 @@
 * Logged in users can create a weighted graph map
 * Logged in users can save their custom maps into a template
 * Logged in users can edit their custom map names and properties
-* Logged in users can delete their maps
+* Logged in users can delete their map templates
 * Logged in users can load their saved templates onto the map
 
 ## 3. Map obstacles 
