@@ -13,6 +13,7 @@
 * Logged in users can edit their custom map names and properties
 * Logged in users can delete their map templates
 * Logged in users can load their saved templates onto the map
+* Logged in users can watch the path finding algorithm traverse their map
 
 ## 3. Map obstacles 
 * Logged in users can add weighted obstacles to maps
